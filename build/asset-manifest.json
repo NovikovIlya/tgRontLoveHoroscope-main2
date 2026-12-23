@@ -1,0 +1,40 @@
+{
+  "files": {
+    "main.css": "./static/css/main.da5bf450.css",
+    "main.js": "./static/js/main.27de9eaa.js",
+    "static/media/card-front.jpg": "./static/media/card-front.95477fb1cd936199a573.jpg",
+    "static/media/sagittarius.png": "./static/media/sagittarius.716da1458ae18fac35a7.png",
+    "static/media/virgo.png": "./static/media/virgo.ba9fc0bb5a2b80a5e435.png",
+    "static/media/aquarius.png": "./static/media/aquarius.81321e5840c6cd5c6218.png",
+    "static/media/taurus.png": "./static/media/taurus.c1221b5b1018cd4462c2.png",
+    "static/media/gemini.png": "./static/media/gemini.9699f3b06bca1723a2d1.png",
+    "static/media/cancer.png": "./static/media/cancer.8fff53d80dade1b57438.png",
+    "static/media/aries.png": "./static/media/aries.7f867b5b0df6d7f66e90.png",
+    "static/media/pisces.png": "./static/media/pisces.7bec3588c0ac7ec259f4.png",
+    "static/media/capricorn.png": "./static/media/capricorn.d63811c414e7978c91d0.png",
+    "static/media/leo.png": "./static/media/leo.391c22d3b17c199ba0e1.png",
+    "static/media/scorpio.gif": "./static/media/scorpio.3b18d857b66437437ec4.gif",
+    "static/media/libra.gif": "./static/media/libra.3a08e4237aadef4ff4e8.gif",
+    "static/media/persik.png": "./static/media/persik.ae9f00727841e011ac15.png",
+    "static/media/horoscope-header.png": "./static/media/horoscope-header.0b6c5376c7452efc7d0b.png",
+    "index.html": "./index.html",
+    "static/media/leo.svg": "./static/media/leo.fb190b7142fd879b04c4627b4fdd0199.svg",
+    "static/media/cancer.svg": "./static/media/cancer.bdff753b5bf08b9ab496c934c8742902.svg",
+    "static/media/virgo.svg": "./static/media/virgo.14eb7af00aac9bca082020b1f6d5b919.svg",
+    "static/media/scorpio.svg": "./static/media/scorpio.90d1efc516d586689c12ab21c47178fe.svg",
+    "static/media/capricorn.svg": "./static/media/capricorn.f814d19f036dd84de6736eccde45a802.svg",
+    "static/media/taurus.svg": "./static/media/taurus.296d6586a661ba07bf68325d34b6b531.svg",
+    "static/media/gemini.svg": "./static/media/gemini.710181da15a2cd53ca292663baa8b4ee.svg",
+    "static/media/aquarius.svg": "./static/media/aquarius.9e6ac1abdca3f077409f8e12280760de.svg",
+    "static/media/pisces.svg": "./static/media/pisces.f11572d6e61afd184529811ac6d893bf.svg",
+    "static/media/aries.svg": "./static/media/aries.6fd4dd158f763655a7dfe1bc8428f013.svg",
+    "static/media/libra.svg": "./static/media/libra.3332e3132485126b5c6d2462f885a376.svg",
+    "static/media/sagittarius.svg": "./static/media/sagittarius.ae90e138b741bae8341e9ae6c163acef.svg",
+    "main.da5bf450.css.map": "./static/css/main.da5bf450.css.map",
+    "main.27de9eaa.js.map": "./static/js/main.27de9eaa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.da5bf450.css",
+    "static/js/main.27de9eaa.js"
+  ]
+}
